@@ -3,11 +3,14 @@ In un mondo nuovo, dove tutti possono creare e rendere disponibili tool con estr
 
 ## Tool per scouting
 
-### Data Volley
-...
+Strumenti professionali:
+* Data Volley
+* ACE
 
-### ACE
-...
+Analisi di referti:
+* https://refertogara.volleyserve.it/ \
+  Strumento completo per l'analisi del referto gara
+* ...
 
 ## Tool per video
 
@@ -18,5 +21,11 @@ In un mondo nuovo, dove tutti possono creare e rendere disponibili tool con estr
 ...
 
 ## Tool per gestione del team e allenamenti
+
+...
+
+## Siti e blog tecnici
+
+* Blog di Andrea Asta: [www.andrea-asta.com](https://www.andrea-asta.com)
 
 ## Tool vari
