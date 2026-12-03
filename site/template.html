@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Volleyball Awesome · Catalogo</title>
+  <meta name="description" content="Strumenti e risorse per allenare, fare scouting e analizzare la pallavolo.">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #132d2b;
+      --muted: #435b56;
+      --paper: #f7f8f2;
+      --line: #cdd9d0;
+      --green: #0c5846;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.5 system-ui, sans-serif; }
+    main { width: min(76rem, calc(100% - 3rem)); margin: 0 auto; padding: 3.2rem 0 2.5rem; }
+    header { padding-bottom: 1.65rem; border-bottom: 3px solid var(--ink); }
+    h1 { font-family: Georgia, serif; font-size: clamp(2.5rem, 7vw, 5.2rem); line-height: 1; letter-spacing: -.055em; margin: 0; }
+    header p { margin: .85rem 0 0; color: var(--muted); font-size: 1.12rem; }
+    a { color: var(--green); text-underline-offset: .18em; }
+    :focus-visible { outline: 3px solid #166e91; outline-offset: 3px; }
+    [hidden] { display: none !important; }
+    form { margin-top: 1.25rem; padding: 1rem; background: #e8eee6; border: 1px solid var(--line); border-radius: .65rem; }
+    .fields { display: grid; grid-template-columns: minmax(12rem, 1.45fr) repeat(4, minmax(0, 1fr)); gap: .75rem; }
+    label { display: grid; gap: .25rem; min-width: 0; font-weight: 650; font-size: .9rem; }
+    input, select, button { font: inherit; color: var(--ink); border-radius: .3rem; min-height: 2.65rem; }
+    input, select { background: var(--white); border: 1px solid #849b8e; padding: .4rem .55rem; width: 100%; min-width: 0; font-weight: 400; }
+    button { border: 1px solid var(--green); background: transparent; padding: .35rem .7rem; color: var(--green); font-weight: 650; cursor: pointer; }
+    button:hover { background: #d7e5d9; }
+    .result-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: .75rem; }
+    .result-bar p { margin: 0; font-variant-numeric: tabular-nums; }
+    .table-wrap { margin-top: 1.25rem; overflow-x: auto; border: 1px solid var(--line); border-radius: .65rem; background: var(--white); }
+    table { text-align: left; border-collapse: collapse; width: 100%; min-width: 51rem; font-size: .94rem; }
+    thead { background: #153f36; color: var(--white); }
+    th, td { padding: .85rem; vertical-align: top; border-bottom: 1px solid var(--line); }
+    tbody tr:last-child > * { border-bottom: 0; }
+    tbody tr:hover { background: #f4f7f1; }
+    tbody th { width: 36%; }
+    tbody th > a { font-size: 1.05rem; }
+    .description { display: block; margin-top: .2rem; color: var(--muted); font-weight: 400; }
+    .links { display: flex; flex-wrap: wrap; gap: .05rem .7rem; margin-top: .35rem; font-weight: 400; font-size: .88rem; }
+    .mobile-note { display: none; }
+    .empty { margin: .85rem 0; padding: .85rem; border-left: 3px solid var(--green); background: var(--white); }
+    footer { display: flex; gap: .4rem 1.1rem; flex-wrap: wrap; margin-top: 1.4rem; }
+    @media (max-width: 55rem) {
+      main { width: calc(100% - 2rem); padding-top: 2rem; }
+      .fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .fields label:first-child { grid-column: 1 / -1; }
+      .mobile-note { display: block; margin: .85rem 0 0; color: var(--muted); font-size: .87rem; }
+      .table-wrap { margin-top: .4rem; }
+      tbody th { position: sticky; left: 0; width: min(53vw, 15rem); background: var(--white); box-shadow: inset -1px 0 var(--line); }
+      thead th:first-child { position: sticky; left: 0; background: #153f36; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Volleyball Awesome</h1>
+      <p>Strumenti e risorse per allenare, fare scouting e analizzare la pallavolo.</p>
+    </header>
+
+    <form id="filters" role="search" aria-label="Filtra il catalogo" hidden>
+      <div class="fields">
+        <label>Cerca<input name="search" type="search" placeholder="Es. rotazioni, video, referto"></label>
+        <label>Categoria<select name="category"><option value="">Tutte</option></select></label>
+        <label>Piattaforma<select name="platform"><option value="">Tutte</option></select></label>
+        <label>Lingua<select name="language"><option value="">Tutte</option></select></label>
+        <label>Costo<select name="cost"><option value="">Tutti</option></select></label>
+      </div>
+      <div class="result-bar">
+        <p id="count" role="status"></p>
+        <button type="reset">Azzera filtri</button>
+      </div>
+    </form>
+
+    <p class="mobile-note">Scorri la tabella in orizzontale per vedere tutte le colonne.</p>
+    <div class="table-wrap" role="region" aria-label="Tabella del catalogo" tabindex="0">
+      <table aria-label="Strumenti e risorse per la pallavolo">
+        <thead>
+          <tr>
+            <th scope="col">Risorsa</th>
+            <th scope="col">Categoria</th>
+            <th scope="col">Piattaforma</th>
+            <th scope="col">Lingue</th>
+            <th scope="col">Licenza</th>
+            <th scope="col">Costo</th>
+          </tr>
+        </thead>
+        <tbody>
+<!-- RIGHE_CATALOGO -->
+        </tbody>
+      </table>
+    </div>
+    <p class="empty" id="empty" hidden>Nessuna risorsa corrisponde ai filtri selezionati.</p>
+
+    <footer>
+      <a href="catalogo.csv" download>Scarica CSV</a>
+      <a href="catalogo.json" download>Scarica JSON</a>
+      <a href="https://github.com/andrea-bologna/volleyball-awesome">Repository GitHub</a>
+      <a href="https://github.com/andrea-bologna/volleyball-awesome/issues/new">Proponi una risorsa</a>
+    </footer>
+  </main>
+  <script>
+    const form = document.querySelector('#filters');
+    const count = document.querySelector('#count');
+    const empty = document.querySelector('#empty');
+    const normalize = value => value.toLocaleLowerCase('it').normalize('NFD').replace(/\p{Diacritic}/gu, '');
+    const filterColumns = { category: 1, platform: 2, language: 3, cost: 5 };
+    const filters = Object.entries(filterColumns).map(([name, column]) => ({
+      name, column, input: form.elements.namedItem(name)
+    }));
+
+    const rows = [...document.querySelectorAll('tbody tr')].map(element => ({
+      element,
+      text: normalize([...element.cells].map(cell => cell.textContent.trim()).join(' ')),
+      values: Object.fromEntries(filters.map(({ name, column }) => {
+        const cell = element.cells[column];
+        const values = (cell.dataset.filter ?? cell.textContent).split(',')
+          .map(value => value.trim());
+        return [name, values];
+      }))
+    }));
+
+    for (const { name, input } of filters) {
+      const values = [...new Set(rows.flatMap(row => row.values[name]))];
+      values.sort((first, second) => first.localeCompare(second, 'it'));
+      for (const value of values) input.add(new Option(value, value));
+    }
+
+    function updateResults() {
+      const search = normalize(form.elements.namedItem('search').value).trim();
+      const terms = search.split(/\s+/).filter(Boolean);
+      let visible = 0;
+      for (const row of rows) {
+        const matchesText = terms.every(term => row.text.includes(term));
+        const matchesFilters = filters.every(({ name, input }) =>
+          !input.value || row.values[name].includes(input.value));
+        row.element.hidden = !(matchesText && matchesFilters);
+        if (!row.element.hidden) visible += 1;
+      }
+      count.textContent = visible === 1
+        ? `1 risorsa su ${rows.length}`
+        : `${visible} risorse su ${rows.length}`;
+      empty.hidden = visible !== 0;
+    }
+
+    form.addEventListener('input', updateResults);
+    form.addEventListener('reset', () => requestAnimationFrame(updateResults));
+    form.addEventListener('submit', event => event.preventDefault());
+    form.hidden = false;
+    updateResults();
+  </script>
+</body>
+</html>
