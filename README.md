@@ -1,2 +1,10 @@
-# volleyball-awesome
-Awesome tools for volleyball coaches and fans
+# Volleyball Awesome
+In un mondo nuovo, dove tutti possono creare e rendere disponibili tool con estrema facilità, ci serve un punto per collezionarli.
+
+## Tool per scouting
+
+## Tool per video
+
+## Tool per gestione del team e allenamenti
+
+## Tool vari
