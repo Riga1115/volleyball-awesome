@@ -142,9 +142,7 @@ Per rivedere, annotare o confrontare azioni e gesti tecnici.
 
 ## Siti e guide tecniche
 
-- **[Volley World - Andrea Asta](https://www.andrea-asta.com/volleyworld)** - Appunti, materiali e discussioni sulla tecnica e sull’allenamento della pallavolo.  
-  **Piattaforma** Web · **Lingue** Italiano · **Licenza** Non indicata · **Costo** Gratuito (accesso libero)
-- **[Come leggere una partita dal referto - Maurizio Napolitano](https://napo.medium.com/alleni-una-squadra-di-pallavolo-chiedi-sempre-il-referto-a-fine-gara-65a19a04659d)** - Guida all’analisi delle rotazioni, dei turni di servizio e delle serie di punti con Referto Volley.  
+- **[Volley World - Andrea Asta](https://www.andrea-asta.com/volleyworld)** - Appunti, materiali e discussioni sulla tecnica e sull’allenamento della pallavolo. 
   **Piattaforma** Web · **Lingue** Italiano · **Licenza** Non indicata · **Costo** Gratuito (accesso libero)
 
 <!-- catalogo:fine -->
