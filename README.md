@@ -3,7 +3,19 @@ In un mondo nuovo, dove tutti possono creare e rendere disponibili tool con estr
 
 ## Tool per scouting
 
-## Tool per video
+### Data Volley
+...
+
+### ACE
+...
+
+## Tool per video
+
+...
+
+## Suggerimenti telecamere
+
+...
 
 ## Tool per gestione del team e allenamenti
 
