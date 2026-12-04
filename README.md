@@ -14,6 +14,7 @@ Una raccolta curata di strumenti e risorse per chi allena, fa scouting o lavora 
 - [Tattica e rotazioni](#tattica-e-rotazioni)
 - [Referti digitali e competizioni](#referti-digitali-e-competizioni)
 - [Siti e guide tecniche](#siti-e-guide-tecniche)
+- [Suggerimenti telecamere](#suggerimenti-telecamere)
 - [Come contribuire](#come-contribuire)
 
 <!-- catalogo:inizio -->
@@ -126,6 +127,12 @@ Per rivedere, annotare o confrontare azioni e gesti tecnici.
   **Piattaforma** Web · **Lingue** Italiano · **Licenza** Non indicata · **Costo** Gratuito (accesso libero)
 - **[Come leggere una partita dal referto - Maurizio Napolitano](https://napo.medium.com/alleni-una-squadra-di-pallavolo-chiedi-sempre-il-referto-a-fine-gara-65a19a04659d)** - Guida all’analisi delle rotazioni, dei turni di servizio e delle serie di punti con Referto Volley.  
   **Piattaforma** Web · **Lingue** Italiano · **Licenza** Non indicata · **Costo** Gratuito (accesso libero)
+
+## Suggerimenti telecamere
+
+Un insieme di dispositivi provati e testati con relativi link per l'acquisto online.
+
+- ... 
 
 <!-- catalogo:fine -->
 
