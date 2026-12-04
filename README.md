@@ -18,6 +18,7 @@ Una raccolta curata di strumenti e risorse per chi allena, fa scouting o lavora 
 - [Tabelloni segnapunti](#tabelloni-segnapunti)
 - [Referti digitali e competizioni](#referti-digitali-e-competizioni)
 - [Siti e guide tecniche](#siti-e-guide-tecniche)
+- [Telecamere](#telecamere)
 - [Come contribuire](#come-contribuire)
 
 <!-- catalogo:inizio -->
@@ -275,6 +276,10 @@ Gratuiti:
   💶 Gratuito (accesso libero) · 📜 Non indicata
 
 <!-- catalogo:fine -->
+
+## Telecamere
+
+Telecamere adatte a riprendere allenamenti e partite in palestra, per lo scouting e l’analisi video.
 
 ## Come contribuire
 
