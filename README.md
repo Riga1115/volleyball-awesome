@@ -104,7 +104,12 @@ A pagamento:
 ## Scouting automatico da video
 
 A pagamento:
-
+  - **[Balltime / Hudl Assist](https://balltime.com/)** - Analisi automatica dei filmati con riconoscimento dei tocchi, taglio dei tempi morti, statistiche e clip.     Il link rimanda a Hudl Assist, che integra Balltime AI.  
+    💻 Web  
+    🗣️ Inglese  
+    💶 A pagamento · 📜 Proprietaria  
+    [Accesso Balltime](https://app.balltime.com/)
+    
 - **[MrScout](https://www.mrscout.it/)** - Estrae dai video giocatori, fondamentali, esiti e zone. Produce tabellini, statistiche, traiettorie e playlist video.  
   💻 Web  
   🗣️ Italiano  
@@ -148,12 +153,6 @@ Gratuiti:
   [Codice sorgente](https://github.com/Kinovea/Kinovea)
 
 A pagamento:
-
-- **[Balltime / Hudl Assist](https://balltime.com/)** - Analisi automatica dei filmati con riconoscimento dei tocchi, taglio dei tempi morti, statistiche e clip. Il link rimanda a Hudl Assist, che integra Balltime AI.  
-  💻 Web  
-  🗣️ Inglese  
-  💶 A pagamento · 📜 Proprietaria  
-  [Accesso Balltime](https://app.balltime.com/)
 
 - **[Cassandra](https://cassandra-streaming.vercel.app/)** - Riproduce allenamenti e partite con un ritardo regolabile. Mostra il punteggio e, con un radar compatibile, la velocità della palla. Permette di salvare clip e rivedere il gesto al rallentatore.  
   💻 Windows  
