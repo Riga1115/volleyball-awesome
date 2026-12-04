@@ -52,7 +52,7 @@ Gratuiti:
   💶 Gratuito · 📜 AGPL-3.0  
   [Codice sorgente](https://github.com/napo/volleyreportxls)
 
-Commerciali:
+A pagamento:
 
 - **[Ace Evolution](https://www.tiebreaktech.com/prodotto/ace/)** - Rileva le statistiche in tempo reale, le sincronizza con il video e consente di creare sequenze delle azioni.  
   💻 Windows, macOS  
@@ -103,7 +103,7 @@ Commerciali:
 
 ## Scouting automatico da video
 
-Commerciali:
+A pagamento:
 
 - **[MrScout](https://www.mrscout.it/)** - Estrae dai video giocatori, fondamentali, esiti e zone. Produce tabellini, statistiche, traiettorie e playlist video.  
   💻 Web  
@@ -147,7 +147,7 @@ Gratuiti:
   💶 Gratuito · 📜 GPL-2.0  
   [Codice sorgente](https://github.com/Kinovea/Kinovea)
 
-Commerciali:
+A pagamento:
 
 - **[Balltime / Hudl Assist](https://balltime.com/)** - Analisi automatica dei filmati con riconoscimento dei tocchi, taglio dei tempi morti, statistiche e clip. Il link rimanda a Hudl Assist, che integra Balltime AI.  
   💻 Web  
@@ -171,7 +171,7 @@ Gratuiti:
   💶 Gratuito · 📜 Proprietaria  
   [Google Play](https://play.google.com/store/apps/details?id=com.spikecam.android) · [App Store](https://apps.apple.com/it/app/spike-cam/id6741018722)
 
-Commerciali:
+A pagamento:
 
 - **[VolleyStation Streamer](https://blog.volleystation.com/getting-started-with-volleystation-streamer/)** - Acquisisce il flusso video e lo distribuisce ai dispositivi dello staff, anche nella vista panchina di VolleyStation Pro.  
   💻 Desktop  
@@ -198,7 +198,7 @@ Gratuiti:
   💶 Gratuito (con registrazione) · 📜 Proprietaria  
   [Accesso al gestionale](https://spikevolley.it/coach/)
 
-Commerciali:
+A pagamento:
 
 - **[Allenamenti.online](https://allenamenti.online/it/)** - Lavagna digitale per preparare esercizi, gestire convocazioni e presenze, rilevare le azioni in panchina e analizzare la gara. Include timer, punteggio e schemi di rotazione.  
   💻 Web  
@@ -237,7 +237,7 @@ Gratuiti:
   💶 Gratuito · 📜 MIT  
   [Versione indicata nel repository](https://maticciofive.github.io/tabellone/) · [Codice sorgente](https://github.com/maticciofive/Tabellone-Punteggio-Pallavolo)
 
-Commerciali:
+A pagamento:
 
 - **[Modern Volleyball Scoreboard](https://volleyball.schunk.dev/)** - Tabellone a schermo intero con gestione di set, time-out e cambi di campo. Permette di condividere il punteggio in diretta tramite un codice per gli spettatori.  
   💻 Web  
@@ -254,7 +254,7 @@ Gratuiti:
   🗣️ Italiano  
   💶 Gratuito · 📜 Proprietaria
 
-Commerciali:
+A pagamento:
 
 - **[VolleyStation League Suite](https://volleystation.com/#home-cards)** - Riunisce refertazione, statistiche, siti e integrazioni televisive per federazioni, leghe e organizzatori.  
   💻 Servizio  
@@ -285,7 +285,7 @@ Telecamere adatte a riprendere allenamenti e partite in palestra, per lo scoutin
 
 Puoi proporre uno strumento, correggere una scheda o condividere una recensione con una [issue](https://github.com/andrea-bologna/volleyball-awesome/issues/new) o una [pull request](https://github.com/andrea-bologna/volleyball-awesome/pulls). Sono benvenute anche esperienze di ripresa in palestra. Per un consiglio sulle telecamere, indica il modello, la posizione di ripresa e cosa sei riuscito a inquadrare.
 
-Per aggiungere uno strumento, copia questo formato nella sezione più adatta e inserisci il link ufficiale. La prima riga è una normale voce Awesome. Le tre righe successive contengono i campi usati dal catalogo: 💻 piattaforma, 🗣️ lingue, e infine 💶 costo e 📜 licenza sulla stessa riga. Termina ogni riga con due spazi, così va a capo. Metti la voce sotto «Gratuiti:» se il costo è gratuito, altrimenti sotto «Commerciali:». Separa piattaforme e lingue con una virgola. Puoi usare parentesi dopo il costo per aggiungere un dettaglio. Se hai una recensione, aggiungi il link e indica se l’hai scritta tu. Per un prezzo indicativo, riporta il piano a cui si riferisce e la data della verifica. Se un dato manca, indica «da verificare».
+Per aggiungere uno strumento, copia questo formato nella sezione più adatta e inserisci il link ufficiale. La prima riga è una normale voce Awesome. Le tre righe successive contengono i campi usati dal catalogo: 💻 piattaforma, 🗣️ lingue, e infine 💶 costo e 📜 licenza sulla stessa riga. Termina ogni riga con due spazi, così va a capo. Metti la voce sotto «Gratuiti:» se il costo è gratuito, altrimenti sotto «A pagamento:». Separa piattaforme e lingue con una virgola. Puoi usare parentesi dopo il costo per aggiungere un dettaglio. Se hai una recensione, aggiungi il link e indica se l’hai scritta tu. Per un prezzo indicativo, riporta il piano a cui si riferisce e la data della verifica. Se un dato manca, indica «da verificare».
 
 ```markdown
 - **[Nome](https://esempio.it/)** - Che cosa fa e in quale situazione è utile.  
