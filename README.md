@@ -31,7 +31,7 @@ Gratuiti:
 
 - **[OpenVolleyScout](https://scout.volleyserve.it/)** - Registra i tocchi durante la gara, associa le azioni al video e genera statistiche e report tattici anche sull’avversario. Funziona anche offline.  
   💻 Web, Windows, macOS, Linux, Android  
-  🗣️ Italiano, Inglese, Altro  
+  🗣️ Italiano, Inglese, Tedesco ed altre 7 linghe  
   💶 Gratuito · 📜 AGPL-3.0-or-later  
   [Codice sorgente](https://github.com/napo/openvolleyscout)
 
@@ -46,7 +46,7 @@ Gratuiti:
   💶 Gratuito · 📜 GPL-3.0  
   [Codice sorgente](https://github.com/davidaffo/VolleyEye)
 
-- **[VolleyReportXLS](https://report.volleyserve.it/)** - Trasforma la foto del proprio modulo di rilevazione cartaceo in statistiche e tabellini. Supporta anche la rilevazione sullo schermo, con esportazione in DVW.  
+- **[VolleyReport](https://report.volleyserve.it/)** - Trasforma la foto del proprio modulo di rilevazione cartaceo in statistiche e tabellini. Supporta anche la rilevazione sullo schermo, con esportazione in DVW.  
   💻 Web, Windows, macOS, Linux, Android  
   🗣️ Italiano, Inglese  
   💶 Gratuito · 📜 AGPL-3.0  
