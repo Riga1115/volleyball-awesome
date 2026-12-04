@@ -14,14 +14,14 @@ ROOT = Path(__file__).resolve().parents[1]
 START = "<!-- catalogo:inizio -->"
 END = "<!-- catalogo:fine -->"
 ROWS = "<!-- RIGHE_CATALOGO -->"
+SUBGROUPS = {"Gratuiti:", "Commerciali:"}
 LINK = r"\[([^\[\]]+)\]\((\S+)\)"
 ENTRY = re.compile(r"[-*+] (\*\*)?" + LINK + r"(?(1)\*\*) - (.+)")
 LIST_ITEM = re.compile(r"(?:[-*+]|\d+[.)])\s+\S")
 EXTRA_LINK = re.compile(LINK)
-METADATA = re.compile(
-    r"\*\*Piattaforma\*\* (.+?) · \*\*Lingue\*\* (.+?) · "
-    r"\*\*Licenza\*\* (.+?) · \*\*Costo\*\* (.+)"
-)
+PLATFORMS = re.compile(r"💻 (.+)")
+LANGUAGES = re.compile(r"🗣\ufe0f? (.+)")
+COST_LICENSE = re.compile(r"💶 (.+?) · 📜 (.+)")
 
 
 def catalog_lines(text):
@@ -62,6 +62,11 @@ def parse_catalog(text):
     for line, content in catalog_lines(text):
         if not content:
             continue
+        if content in SUBGROUPS:
+            if current is not None and not seen_metadata:
+                raise ValueError(f"riga {current_line}: mancano i campi per {current['nome']}")
+            current = None
+            continue
         if content.startswith("## ") or LIST_ITEM.match(content):
             if current is not None and not seen_metadata:
                 raise ValueError(f"riga {current_line}: mancano i campi per {current['nome']}")
@@ -87,17 +92,23 @@ def parse_catalog(text):
             continue
         if current is None:
             continue
-        match = METADATA.fullmatch(content)
-        if match and not seen_metadata:
-            platforms, languages, license_name, cost = match.groups()
-            current.update(
-                piattaforme=split_field(platforms, line),
-                lingue=split_field(languages, line),
-                licenza=license_name,
-                costo=cost,
-            )
-            seen_metadata = True
-            continue
+        if not seen_metadata:
+            if "piattaforme" not in current:
+                match = PLATFORMS.fullmatch(content)
+                if match:
+                    current["piattaforme"] = split_field(match[1], line)
+                    continue
+            elif "lingue" not in current:
+                match = LANGUAGES.fullmatch(content)
+                if match:
+                    current["lingue"] = split_field(match[1], line)
+                    continue
+            else:
+                match = COST_LICENSE.fullmatch(content)
+                if match:
+                    current.update(licenza=match[2], costo=match[1])
+                    seen_metadata = True
+                    continue
         if seen_metadata and not seen_links:
             links = [EXTRA_LINK.fullmatch(item) for item in content.split(" · ")]
             if all(links):
