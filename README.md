@@ -27,37 +27,50 @@ Per ogni strumento indichiamo:
 
 Per rilevare i fondamentali durante la partita o a partire dal video e analizzare le prestazioni.
 
-**🟢 Gratuiti**
+Gratuiti
+
 - **[OpenVolleyScout](https://scout.volleyserve.it/)** - Registra i tocchi durante la gara, associa le azioni al video e genera statistiche e report tattici anche sull’avversario. Funziona anche offline.  
   🖥️ Web, Windows, macOS, Linux, Android · 🌐 Italiano, Inglese, Altro · 📝 AGPL-3.0-or-later · 💰 Gratuito  
   [Codice sorgente](https://github.com/napo/openvolleyscout)
+
 - **[Volley D.A.T.S.](https://volleydats.netlify.app/)** - Rileva giocatore, fondamentale ed esito in tre tocchi. Produce statistiche per set e rotazione, mappe dei colpi e report. Include una lavagna tattica e funzioni per gestire la squadra.  
   🖥️ Web, Windows, Android · 🌐 Italiano, Inglese, Spagnolo, Francese, Tedesco, Portoghese, Polacco, Turco, Giapponese · 📝 Non indicata · 💰 Gratuito
+
 - **[VolleyEye](https://volleyeye.davidaffo.com/)** - App open source per scouting dal vivo e da video, analisi di gara e importazione ed esportazione di file DataVolley. Funziona anche offline.  
   🖥️ Web · 🌐 Italiano · 📝 GPL-3.0 · 💰 Gratuito  
   [Codice sorgente](https://github.com/davidaffo/VolleyEye)
+
 - **[VolleyReportXLS](https://report.volleyserve.it/)** - Trasforma la foto del proprio modulo di rilevazione cartaceo in statistiche e tabellini. Supporta anche la rilevazione sullo schermo, con esportazione in DVW.  
   🖥️ Web, Windows, macOS, Linux, Android · 🌐 Italiano, Inglese · 📝 AGPL-3.0 · 💰 Gratuito  
   [Codice sorgente](https://github.com/napo/volleyreportxls)
 
-**💼 Commerciali**
+Commerciali
+
 - **[Ace Evolution](https://www.tiebreaktech.com/prodotto/ace/)** - Rileva le statistiche in tempo reale, le sincronizza con il video e consente di creare sequenze delle azioni.  
   🖥️ Windows, macOS · 🌐 Da verificare · 📝 Proprietaria · 💰 A pagamento (secondo la licenza)
+
 - **[Data Volley 4](https://www.dataproject.com/Products/IT/it/Pallavolo/DataVolley4)** - Rileva i fondamentali di una o di entrambe le squadre. Permette di analizzare i dati per giocatore, zona e rotazione e di rivedere le azioni sincronizzate con il video.  
   🖥️ Windows · 🌐 Italiano, Inglese, Altro · 📝 Proprietaria · 💰 A pagamento (licenza annuale, edizioni Lite e Professional)
+
 - **[DVW Analyzer Pro](https://dvwanalyzerpro.com/pro/)** - Analizza i file .dvw per studiare gli avversari e preparare il foglio gara. Include lavagna tattica, video sincronizzato e report. La rilevazione dal vivo a codici o a click è disponibile come modulo aggiuntivo.  
   🖥️ Windows · 🌐 Italiano · 📝 Proprietaria · 💰 A pagamento (licenza annuale per PC)
+
 - **[DVW Analyzer Scout](https://dvwanalyzerpro.com/scout/)** - Rileva le azioni dalla panchina in formato .dvw. Dopo la gara consente di rivedere tabellino, direzioni d’attacco e distribuzione del palleggiatore.  
   🖥️ Windows, Android · 🌐 Italiano · 📝 Proprietaria · 💰 A pagamento (licenza annuale per dispositivo)
+
 - **[Hubble](https://webmister.pythonanywhere.com/)** - Legge i file scout .dvw o .db durante la partita e aggiorna in diretta tabellino, statistiche, rotazioni e distribuzione del palleggiatore. L’uploader gira su Windows e la dashboard si apre nel browser.  
   🖥️ Web, Windows · 🌐 Italiano, Inglese · 📝 Non indicata · 💰 Da verificare (beta aperta)
+
 - **[Spike Volley Scout](https://spikevolley.it/scout)** - Servizio web di scouting della suite Spike Volley. L’app si apre dopo l’accesso tramite Spike ID.  
   🖥️ Web · 🌐 Italiano · 📝 Non indicata · 💰 Da verificare (registrazione gratuita)
+
 - **[VolleyStation Pro](https://volleystation.freshdesk.com/support/solutions/articles/103000030663-volleystation-manual)** - Software desktop per rilevare azioni, sincronizzare dati e video, creare montaggi e costruire report e fogli di calcolo personalizzati.  
   🖥️ Windows, macOS, Linux · 🌐 Italiano, Inglese, Altro · 📝 Proprietaria · 💰 A pagamento  
   [Sito VolleyStation](https://volleystation.com/)
+
 - **[VolleyStation Remote Scouting](https://volleystation.com/#home-cards)** - Servizio di rilevazione a distanza affidato agli analisti del fornitore, con dati disponibili anche durante la gara.  
   🖥️ Servizio · 🌐 Da verificare · 📝 Non indicata · 💰 Su preventivo
+
 - **[VolleyStation VS Online](https://online.volleystation.com/)** - Versione online del sistema statistico Pro, pensata per condividere i dati dello scout con il resto dello staff e della squadra.  
   🖥️ Web · 🌐 Da verificare · 📝 Proprietaria · 💰 Da verificare  
   [Presentazione ufficiale](https://volleystation.com/#home-cards)
@@ -66,51 +79,122 @@ Per rilevare i fondamentali durante la partita o a partire dal video e analizzar
 
 Per ricostruire l’andamento dei set e analizzare le rotazioni a partire dal referto.
 
-**🟢 Gratuiti**
+Gratuiti
+
 - **[Referto Volley](https://refertogara.volleyserve.it/)** - Importa i referti elettronici PDF compatibili o inserisce i dati a mano. Confronta le rotazioni e le fasi di break point e cambio palla, anche su più gare della stessa squadra. I PDF vengono elaborati sul dispositivo.  
   🖥️ Web, Windows, macOS, Linux, Android, iOS · 🌐 Italiano · 📝 AGPL-3.0-or-later · 💰 Gratuito  
-  [Codice sorgente](https://github.com/napo/analisirefertogara) · [Referto di esempio](https://github.com/napo/analisirefertogara/blob/main/Referto_Melodic_Spikers_vs_Hollywood_Blockers.pdf)
+  [Codice sorgente](https://github.com/napo/analisirefertogara) · [Referto di esempio](https://github.com/napo/analisirefertogara/blob/main/Referto_Melodic_Spikers_vs_Hollywood_Blockers.pdf)  · [Come leggere una partita dal referto](https://napo.medium.com/alleni-una-squadra-di-pallavolo-chiedi-sempre-il-referto-a-fine-gara-65a19a04659d)
 
 ## Analisi video
 
 Per rivedere, annotare o confrontare azioni e gesti tecnici.
 
-**🟢 Gratuiti**
+Gratuiti
+
 - **[Kinovea](https://www.kinovea.org/)** - Rallenta i filmati, aggiunge annotazioni e confronta due riprese affiancate. Si può usare, per esempio, per confrontare due esecuzioni della battuta.  
   🖥️ Windows · 🌐 Italiano, Inglese, Altro · 📝 GPL-2.0 · 💰 Gratuito  
   [Codice sorgente](https://github.com/Kinovea/Kinovea)
 
-**💼 Commerciali**
+Commerciali
+
 - **[Balltime / Hudl Assist](https://balltime.com/)** - Analisi automatica dei filmati con riconoscimento dei tocchi, taglio dei tempi morti, statistiche e clip. Il link rimanda a Hudl Assist, che integra Balltime AI.  
   🖥️ Web · 🌐 Inglese · 📝 Proprietaria · 💰 A pagamento  
   [Accesso Balltime](https://app.balltime.com/)
+
 - **[Cassandra](https://cassandra-streaming.vercel.app/)** - Riproduce allenamenti e partite con un ritardo regolabile. Mostra il punteggio e, con un radar compatibile, la velocità della palla. Permette di salvare clip e rivedere il gesto al rallentatore.  
   🖥️ Windows · 🌐 Da verificare (manuali in italiano e inglese) · 📝 Proprietaria · 💰 A pagamento (€49/anno per un PC, prova di 7 giorni, verificato il 3 dicembre 2026)  
   [Manuale italiano](https://cassandra-streaming.vercel.app/manuale.pdf) · [Prezzi](https://cassandra-streaming.vercel.app/#prezzo)
+
 - **[MrScout](https://www.mrscout.it/)** - Estrae dai video giocatori, fondamentali, esiti e zone. Produce tabellini, statistiche, traiettorie e playlist video.  
   🖥️ Web · 🌐 Italiano · 📝 Proprietaria · 💰 A pagamento  
   [Prezzi](https://www.mrscout.it/quanto-costa)
+
 - **[SmashVision AI](https://smashvision.ai/)** - Riconosce azioni e giocatori nei video caricati o trasmessi in diretta. Produce statistiche per giocatore e rotazione, clip e, nei piani che lo prevedono, esportazione DVW.  
   🖥️ Web · 🌐 Inglese · 📝 Proprietaria · 💰 A pagamento (prova gratuita)  
   [Prezzi](https://smashvision.ai/pricing)
+
 - **[VolleyStation VS Next](https://next.volleystation.com/)** - Usa la visione artificiale per analizzare una partita da un singolo video, produrre montaggi e consultare dati di prestazione e dati fisici.  
   🖥️ Web · 🌐 Da verificare · 📝 Proprietaria · 💰 Da verificare  
   [Presentazione ufficiale](https://volleystation.com/#home-cards)
 
 ## Riprese e streaming
 
-**🟢 Gratuiti**
+Gratuiti
+
 - **[Spike CAM](https://www.spikevolley.it/cam.php)** - Trasmette partite di pallavolo dallo smartphone sul canale YouTube SpikeVolley TV.  
   🖥️ Android, iOS · 🌐 Italiano · 📝 Proprietaria · 💰 Gratuito  
   [Google Play](https://play.google.com/store/apps/details?id=com.spikecam.android) · [App Store](https://apps.apple.com/it/app/spike-cam/id6741018722)
 
-**💼 Commerciali**
+Commerciali
+
 - **[VolleyStation Streamer](https://blog.volleystation.com/getting-started-with-volleystation-streamer/)** - Acquisisce il flusso video e lo distribuisce ai dispositivi dello staff, anche nella vista panchina di VolleyStation Pro.  
   🖥️ Desktop · 🌐 Da verificare · 📝 Proprietaria · 💰 Da verificare
 
 ## Squadra e allenamenti
 
-**🟢 Gratuiti**
+Gratuiti
+
 - **[Volley Coaching System](https://www.andrea-asta.com/VCS/)** - Consente di programmare sedute, condividere esercizi e gestire le presenze delle proprie squadre.  
   🖥️ Web · 🌐 Italiano · 📝 Da verificare · 💰 Gratuito (con registrazione)
-- **[Spike Coach](
+
+- **[Spike Coach](https://www.spikevolley.it/coach/benvenuto.html)** - Gestisce rosa, presenze, calendario, carico di lavoro e programmazione stagionale. Importa gare FIPAV e CSI da Spike Volley e legge i file scout DataVolley.  
+  🖥️ Web · 🌐 Italiano · 📝 Proprietaria · 💰 Gratuito (con registrazione)  
+  [Accesso al gestionale](https://spikevolley.it/coach/)
+
+- **[VolleyCoach Manager / EserciziPallavolo.it](https://esercizipallavolo.it/)** - Prototipo web per archiviare esercizi e comporre schede di allenamento.  
+  🖥️ Web · 🌐 Italiano · 📝 Non indicata · 💰 Da verificare
+
+Commerciali
+
+- **[Spond](https://spond.com/)** - Organizza calendari, convocazioni, disponibilità e messaggi per squadre e società sportive. Supporta la raccolta di quote e pagamenti.  
+  🖥️ Web, Android, iOS · 🌐 Inglese, Tedesco, Altro · 📝 Proprietaria · 💰 Gratuito (funzioni base)
+
+## Tattica e rotazioni
+
+Gratuiti
+
+- **[Rotazioni volley](https://rotazioni.volleyserve.it/)** - Visualizza le sei rotazioni, anima gli spostamenti, modifica gli schemi di ricezione e mostra competenze e possibili falli di posizione.  
+  🖥️ Web, Windows, macOS, Linux, Android · 🌐 Italiano · 📝 AGPL-3.0-or-later · 💰 Gratuito  
+  [Codice sorgente](https://github.com/napo/rotazionivolley)
+
+## Referti digitali e competizioni
+
+Gratuiti
+
+- **[Spike Volley](https://www.spikevolley.it/)** - Consulta risultati, classifiche, calendari e tabellini di campionati FIPAV e CSI. Le app mobili offrono anche aggiornamenti e notifiche sulle gare.  
+  🖥️ Web, Android, iOS · 🌐 Italiano · 📝 Proprietaria · 💰 Gratuito
+
+Commerciali
+
+- **[VolleyStation League Suite](https://volleystation.com/#home-cards)** - Riunisce refertazione, statistiche, siti e integrazioni televisive per federazioni, leghe e organizzatori.  
+  🖥️ Servizio · 🌐 Da verificare · 📝 Proprietaria · 💰 Su preventivo
+
+- **[VolleyStation VS Score](https://score.volleystation.com/)** - Referto digitale per tornei, con punteggi live, sequenza dei punti e statistiche per squadre e giocatori. Supporta anche beach e snow volley.  
+  🖥️ Android, iOS · 🌐 Da verificare · 📝 Proprietaria · 💰 Da verificare (servizio per organizzatori)
+
+## Siti e guide tecniche
+
+Gratuiti
+
+- **[Volley World - Andrea Asta](https://www.andrea-asta.com/volleyworld)** - Appunti, materiali e discussioni sulla tecnica e sull’allenamento della pallavolo.  
+  🖥️ Web · 🌐 Italiano · 📝 Non indicata · 💰 Gratuito (accesso libero)
+
+## Suggerimenti telecamere
+
+Un insieme di dispositivi provati e testati con relativi link per l'acquisto online.
+
+- ...
+
+<!-- catalogo:fine -->
+
+## Come contribuire
+
+Puoi proporre uno strumento, correggere una scheda o condividere una recensione con una [issue](https://github.com/andrea-bologna/volleyball-awesome/issues/new) o una [pull request](https://github.com/andrea-bologna/volleyball-awesome/pulls). Sono benvenute anche esperienze di ripresa in palestra. Per un consiglio sulle telecamere, indica il modello, la posizione di ripresa e cosa sei riuscito a inquadrare.
+
+Per aggiungere uno strumento, copia questo formato nella sezione più adatta e inserisci il link ufficiale. La prima riga è una normale voce Awesome e la seconda contiene i campi usati dal catalogo. Separa piattaforme e lingue con una virgola. Puoi usare parentesi dopo il costo per aggiungere un dettaglio. Se hai una recensione, aggiungi il link e indica se l’hai scritta tu. Per un prezzo indicativo, riporta il piano a cui si riferisce e la data della verifica. Se un dato manca, indica «da verificare».
+
+```markdown
+- **[Nome](https://esempio.it/)** - Che cosa fa e in quale situazione è utile.  
+  🖥️ Web, Windows · 🌐 Italiano · 📝 GPL-3.0 · 💰 Gratuito  
+  [Codice sorgente](https://esempio.it/codice) · [Recensione](https://esempio.it/recensione)
+```
