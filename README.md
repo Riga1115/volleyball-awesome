@@ -205,6 +205,11 @@ A pagamento:
   💶 Freemium (piano gratuito e abbonamenti) · 📜 Proprietaria  
   [Prezzi](https://allenamenti.online/it/prezzi)
 
+- **[One4Volley](https://one4sport.com/)** - Piattaforma per allenatori e società. Programmazione stagionale per squadra (palestra, sabbia, pesi, gare, recupero) condivisa con staff e atleti. Creazione allenamenti con libreria esercizi e community esercizi. Esercizi generati con l'IA a partire da obiettivo, livello e durata, con svolgimento, correzioni, errori comuni e progressioni, modificabili e salvabili in archivio. Lavagna tattica con mouse, penna o dito. Analisi dei file DataVolley (.dvw): studio pre-gara dell'avversario su più scout e video; tabellino post-gara, direzioni d'attacco, timeline, distribuzione dell'alzatore, campetti a coni per giocatore e rotazioni di partenza. Foglio gara pre-partita personalizzabile, stampabile in A4 e condivisibile con gli atleti. Analisi pre-gara condivisibili con atleti e staff. Scout live in gara, in allenamento e su squadre esterne, anche solo battuta e ricezione. Video agganciato allo scout con ricerca delle azioni per codice, montaggi e video ritardato con la velocità di battuta sovrapposta. Inserimento rapido della velocità di battuta con medie per giocatore e per tipo di battuta. Area atleta con calendario, convocazioni, comunicazioni, schede, pesi, salute, chat e feedback sullo stato di forma. Area preparazione atletica con creazione e assegnazione per atleta di schede pesi e monitoraggio dei carichi. Area fisioterapia e dirigenza. Piano Club per le società, con calendario di tutte le squadre, direzione tecnica e sportiva con programmazione degli obiettivi.  
+  💻 Web (PC, tablet, smartphone)  
+  🗣️ Italiano, Inglese  
+  💶 Freemium (piano Free; Starter 4,99 €/mese, Team 9,99 €/mese, Pro 14,99 €/mese, Club 39,99 €/mese per 3 utenti Pro; prova gratuita di 15 giorni senza carta; verificato il 5 dicembre 2026) · 📜 Proprietaria
+
 - **[VolleyCoach Manager / EserciziPallavolo.it](https://esercizipallavolo.it/)** - Prototipo web per archiviare esercizi e comporre schede di allenamento.  
   💻 Web  
   🗣️ Italiano  
